@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doucé Cake Studio | Softness you can taste</title>
+  <meta name="description" content="Doucé Cake Studio — soft cakes, cupcakes and slices, baked fresh every morning. Softness you can taste.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body class="loading">
+
+  <!-- shared filter: makes the logo font soft & bubbly -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <filter id="goo" x="-10%" y="-25%" width="120%" height="150%"><feGaussianBlur stdDeviation="3"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter>
+    <filter id="gooSm" x="-10%" y="-25%" width="120%" height="150%"><feGaussianBlur stdDeviation="1.6"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter>
+  </defs></svg>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg class="loader-cherry" viewBox="0 0 120 150"><path d="M64 80 C66 50 78 30 98 20" fill="none" stroke="#4B2A22" stroke-width="7" stroke-linecap="round"/><path d="M90 22 C104 8 124 12 118 24 C104 32 96 30 90 22Z" fill="#7BB67A"/><circle cx="58" cy="104" r="40" fill="#E0464B"/><ellipse cx="44" cy="90" rx="11" ry="7" fill="#fff" opacity=".7" transform="rotate(-30 44 90)"/></svg>
+    <div class="loader-shadow"></div>
+    <p class="loader-text">baking something sweet…</p>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="nav-logo" aria-label="Doucé home"><svg class="nav-wm" viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg"><defs><filter id="hlg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="3.8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#hlg)"><text x="259" y="240" font-family="Archivo Black, Arial Black" font-size="220" letter-spacing="-6" rotate="4 -3 5 -3" fill="#5D8BD6"><tspan dy="-8">o</tspan><tspan dy="12">u</tspan><tspan dy="-10">c</tspan><tspan dy="6">é</tspan></text></g><g transform="translate(-28.4 -40) scale(.6667)"><defs><filter id="hldg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="7"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#hldg)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#5D8BD6">D</text></g><path d="M318 150 C322 118 338 98 362 88" fill="none" stroke="#4B2A22" stroke-width="9" stroke-linecap="round"/><path d="M352 92 C372 72 404 76 410 92 C390 104 368 104 352 92Z" fill="#7BB67A" stroke="#4B2A22" stroke-width="5"/><circle cx="310" cy="170" r="34" fill="#E0464B" stroke="#4B2A22" stroke-width="7"/><ellipse cx="298" cy="158" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-30 298 158)"/></g></svg></a>
+      <nav class="menu-links" id="menuLinks">
+        <a href="#menu">Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#custom">Custom Cakes</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-small nav-cta">Order now</a>
+      <button class="nav-btn" id="navBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO (split, scalloped edge) ============ -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <div class="pattern" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="badge reveal-hero" style="--d:0"><svg class="badge-icon" aria-hidden="true" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+<circle cx="300" cy="300" r="300" fill="#7FA8E6"/><circle cx="300" cy="300" r="270" fill="none" stroke="#FFF9F0" stroke-width="6" stroke-dasharray="2 22" stroke-linecap="round" opacity=".7"/>
+<defs><filter id="hbdg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="7"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#hbdg)" transform="translate(10 13)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#4B2A22">D</text></g><g filter="url(#hbdg)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#FFF9F0">D</text></g><path d="M318 150 C322 118 338 98 362 88" fill="none" stroke="#4B2A22" stroke-width="9" stroke-linecap="round"/><path d="M352 92 C372 72 404 76 410 92 C390 104 368 104 352 92Z" fill="#7BB67A" stroke="#4B2A22" stroke-width="5"/><circle cx="310" cy="170" r="34" fill="#E0464B" stroke="#4B2A22" stroke-width="7"/><ellipse cx="298" cy="158" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-30 298 158)"/>
+<g stroke-linecap="round" stroke-width="12">
+ <path d="M150 170 l22 -10" stroke="#F99B45"/><path d="M455 210 l14 20" stroke="#FFF9F0"/>
+ <path d="M140 420 l20 14" stroke="#FFF9F0"/><path d="M460 430 l22 -8" stroke="#F99B45"/>
+ <path d="M200 110 l6 -22" stroke="#A3A9EE"/><path d="M420 480 l-8 20" stroke="#A3A9EE"/></g>
+</svg></div>
+          <div class="hero-wm reveal-hero" style="--d:.1">
+            <span class="spark s-l" aria-hidden="true">✦</span>
+            <svg class="hero-wordmark" role="img" aria-label="Doucé" viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg"><defs><filter id="hwg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="3.8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#hwg)"><text x="259" y="240" font-family="Archivo Black, Arial Black" font-size="220" letter-spacing="-6" rotate="4 -3 5 -3" fill="#4B2A22"><tspan dy="-8">o</tspan><tspan dy="12">u</tspan><tspan dy="-10">c</tspan><tspan dy="6">é</tspan></text></g><g transform="translate(-28.4 -40) scale(.6667)"><defs><filter id="hwdg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="7"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#hwdg)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#4B2A22">D</text></g><path d="M318 150 C322 118 338 98 362 88" fill="none" stroke="#4B2A22" stroke-width="9" stroke-linecap="round"/><path d="M352 92 C372 72 404 76 410 92 C390 104 368 104 352 92Z" fill="#7BB67A" stroke="#4B2A22" stroke-width="5"/><circle cx="310" cy="170" r="34" fill="#E0464B" stroke="#4B2A22" stroke-width="7"/><ellipse cx="298" cy="158" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-30 298 158)"/></g></svg>
+            <span class="spark s-r" aria-hidden="true">✦</span>
+          </div>
+          <h1 class="hero-title bubbly reveal-hero" style="--d:.2">Softness you can taste.</h1>
+          <p class="hero-sub reveal-hero" style="--d:.3">A little cake studio baking soft cakes, cupcakes and slices fresh every morning.</p>
+          <div class="pills reveal-hero" style="--d:.4"><span>Custom Cakes</span><span>Cupcakes</span><span>Slices</span></div>
+          <div class="hero-btns reveal-hero" style="--d:.5">
+            <a href="#menu" class="btn">See the menu</a>
+            <a href="#contact" class="btn btn-ghost">Order a cake</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="sprinkles" id="sprinkles" aria-hidden="true"></div>
+        <div class="hero-circle" aria-hidden="true"></div>
+        <img class="hero-cake" id="heroCake" src="images/strawberry-cake.png" alt="Strawberry cream layer cake">
+        <img class="hero-mini" src="images/raspberry-cupcake.png" alt="" aria-hidden="true">
+        <div class="hero-sticker bubbly" aria-hidden="true">baked<br>today!</div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track bubbly">
+      <span>soft cakes</span><i>●</i><span>big smiles</span><i>●</i><span>baked fresh daily</span><i>●</i><span>made with love</span><i>●</i>
+      <span>soft cakes</span><i>●</i><span>big smiles</span><i>●</i><span>baked fresh daily</span><i>●</i><span>made with love</span><i>●</i>
+    </div></div>
+
+    <!-- ============ MENU (framed card) ============ -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="menu-book reveal">
+          <div class="menu-top">
+            <span class="menu-name">DOUCÉ CAKE STUDIO</span>
+            <span class="menu-page">n o. <b id="pageNum">1</b></span>
+          </div>
+          <div class="menu-frame">
+            <h2 class="menu-title"><span>menu</span></h2>
+            <div class="slider" id="slider" tabindex="0" aria-roledescription="carousel" aria-label="Doucé menu">
+              <div class="track" id="track">
+              <article class="slide active" data-i="0" aria-label="1 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/cheesecake-pour.png" alt="Basque Choco Cheesecake"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">slices</p>
+                  <h3 class="bubbly">Basque Choco Cheesecake</h3>
+                  <p class="desc">Burnt-top cheesecake, kissed with warm melted chocolate</p>
+                  <span class="price">Rs. 950</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="1" aria-label="2 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/choco-slice-2.png" alt="Triple Chocolate Slice"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">slices</p>
+                  <h3 class="bubbly">Triple Chocolate Slice</h3>
+                  <p class="desc">Three chocolate layers, silky ganache and a little swirl</p>
+                  <span class="price">Rs. 850</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="2" aria-label="3 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/red-velvet.png" alt="Red Velvet Slice"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">slices</p>
+                  <h3 class="bubbly">Red Velvet Slice</h3>
+                  <p class="desc">Velvety red sponge with cream cheese frosting</p>
+                  <span class="price">Rs. 900</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="3" aria-label="4 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/raspberry-cupcake.png" alt="Red Velvet Raspberry"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">cupcakes &amp; minis</p>
+                  <h3 class="bubbly">Red Velvet Raspberry</h3>
+                  <p class="desc">Red velvet, cream cheese swirl and fresh raspberries</p>
+                  <span class="price">Rs. 450</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="4" aria-label="5 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/cherry-cream.png" alt="Cherry Cloud"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">cupcakes &amp; minis</p>
+                  <h3 class="bubbly">Cherry Cloud</h3>
+                  <p class="desc">Vanilla cupcake under a cloud of cherry-ripple cream</p>
+                  <span class="price">Rs. 420</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="5" aria-label="6 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/matcha-fork.png" alt="Matcha Mango Bite"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">cupcakes &amp; minis</p>
+                  <h3 class="bubbly">Matcha Mango Bite</h3>
+                  <p class="desc">Soft matcha sponge with sunny mango cream</p>
+                  <span class="price">Rs. 550</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="6" aria-label="7 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/strawberry-cake.png" alt="Strawberry Cream Layer Cake"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">whole cakes</p>
+                  <h3 class="bubbly">Strawberry Cream Layer Cake</h3>
+                  <p class="desc">Three sponge layers, whipped cream and fresh strawberries</p>
+                  <span class="price">Rs. 6,500</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="7" aria-label="8 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/choco-whisk.png" alt="Chocolate Ganache Cake"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">whole cakes</p>
+                  <h3 class="bubbly">Chocolate Ganache Cake</h3>
+                  <p class="desc">Rich chocolate sponge, hand-whipped ganache</p>
+                  <span class="price">Rs. 7,200</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article>
+              <article class="slide" data-i="8" aria-label="9 of 9">
+                <div class="slide-img"><span class="blob" aria-hidden="true"></span><img src="images/cheesecake-pour.png" alt="Basque Cheesecake (whole)"></div>
+                <div class="slide-text">
+                  <p class="menu-cat">whole cakes</p>
+                  <h3 class="bubbly">Basque Cheesecake (whole)</h3>
+                  <p class="desc">Creamy, caramelised and perfect for sharing</p>
+                  <span class="price">Rs. 6,800</span>
+                  <a href="#contact" class="btn btn-small slide-btn">Order this</a>
+                </div>
+              </article></div>
+              <button class="arrow arrow-l" id="prev" aria-label="Previous cake">←</button>
+              <button class="arrow arrow-r" id="next" aria-label="Next cake">→</button>
+            </div>
+            <div class="dots" id="dots"><button class="dot-b active" data-go="0" aria-label="Go to cake 1"></button><button class="dot-b" data-go="1" aria-label="Go to cake 2"></button><button class="dot-b" data-go="2" aria-label="Go to cake 3"></button><button class="dot-b" data-go="3" aria-label="Go to cake 4"></button><button class="dot-b" data-go="4" aria-label="Go to cake 5"></button><button class="dot-b" data-go="5" aria-label="Go to cake 6"></button><button class="dot-b" data-go="6" aria-label="Go to cake 7"></button><button class="dot-b" data-go="7" aria-label="Go to cake 8"></button><button class="dot-b" data-go="8" aria-label="Go to cake 9"></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT (cute animated cake) ============ -->
+    <section class="section about" id="about">
+      <div class="scallop-top" aria-hidden="true"></div>
+      <div class="container about-grid">
+        <div class="cute-cake reveal" aria-hidden="true">
+          <svg viewBox="0 250 600 430">
+            <ellipse cx="300" cy="640" rx="250" ry="34" fill="#4A73BE" opacity=".35"/><ellipse cx="300" cy="622" rx="240" ry="30" fill="#fff"/>
+            <g class="cc-body">
+              <rect x="106" y="392" width="388" height="250" rx="34" fill="#F7EBDD"/><ellipse cx="300" cy="392" rx="194" ry="31" fill="#FFF9F0"/>
+              <path d="M106 392 A194 31 0 0 0 494 392 A194 31 0 0 0 106 392Z" fill="#5D8BD6"/>
+              <rect x="101" y="398" width="22" height="70" rx="11" fill="#5D8BD6"/><rect x="150" y="410" width="22" height="45" rx="11" fill="#5D8BD6"/><rect x="200" y="416" width="22" height="95" rx="11" fill="#5D8BD6"/><rect x="250" y="420" width="22" height="55" rx="11" fill="#5D8BD6"/><rect x="300" y="420" width="22" height="105" rx="11" fill="#5D8BD6"/><rect x="350" y="418" width="22" height="60" rx="11" fill="#5D8BD6"/><rect x="400" y="412" width="22" height="90" rx="11" fill="#5D8BD6"/><rect x="448" y="402" width="22" height="50" rx="11" fill="#5D8BD6"/>
+              <g class="eyes"><circle cx="255" cy="545" r="11" fill="#4B2A22"/><circle cx="345" cy="545" r="11" fill="#4B2A22"/></g>
+              <path d="M282 566 Q300 584 318 566" stroke="#4B2A22" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <ellipse cx="225" cy="570" rx="18" ry="10" fill="#F2A0A6" opacity=".8"/><ellipse cx="375" cy="570" rx="18" ry="10" fill="#F2A0A6" opacity=".8"/>
+              <circle cx="170" cy="384" r="20" fill="#FFF9F0"/><circle cx="240" cy="396" r="20" fill="#FFF9F0"/><circle cx="360" cy="396" r="20" fill="#FFF9F0"/><circle cx="430" cy="384" r="20" fill="#FFF9F0"/>
+              <g class="cc-cherry"><path d="M302 330 C306 290 322 266 346 252" fill="none" stroke="#4B2A22" stroke-width="6" stroke-linecap="round"/><path d="M338 255 C352 238 376 240 380 252 C364 262 350 262 338 255Z" fill="#7BB67A"/><circle cx="300" cy="352" r="34" fill="#E0464B"/><ellipse cx="288" cy="340" rx="10" ry="6" fill="#fff" opacity=".7" transform="rotate(-30 288 340)"/></g>
+            </g>
+          </svg>
+          <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span>
+        </div>
+        <div class="about-text reveal">
+          <p class="kicker">OUR STORY</p>
+          <h2 class="bubbly">a little studio<br>with a <span class="blue">soft</span> heart</h2>
+          <p><b>Doucé</b> comes from <i>douce</i>, French for soft and sweet. That's exactly what we bake: fluffy sponges, silky creams and happy little cakes that make any day better.</p>
+          <p>Everything is made by hand in small batches, with real butter, fresh cream and zero shortcuts.</p>
+          <div class="features">
+            <div class="feature"><span class="f-ico">🍰</span><b>Baked fresh</b><small>every single morning</small></div>
+            <div class="feature"><span class="f-ico">🧈</span><b>Real ingredients</b><small>butter, cream &amp; fruit</small></div>
+            <div class="feature"><span class="f-ico">💙</span><b>Made with love</b><small>by hand, in small batches</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CUSTOM CAKES ============ -->
+    <section class="section custom" id="custom">
+      <div class="container">
+        <p class="kicker center reveal">CUSTOM CAKES</p>
+        <h2 class="bubbly center reveal" style="color:var(--cream)">your party, <span class="blue">your cake</span></h2>
+        <p class="lead center reveal">Birthdays, weddings or just because. Tell us your dream cake and we'll bake it soft &amp; sweet.</p>
+        <div class="steps">
+          <div class="step reveal"><span class="step-num bubbly">1</span><h3 class="bubbly">pick a flavour</h3><p>Vanilla, chocolate, red velvet, matcha or strawberry.</p></div>
+          <div class="step reveal"><span class="step-num bubbly">2</span><h3 class="bubbly">dream the design</h3><p>Share your theme, colours and a photo you love.</p></div>
+          <div class="step reveal"><span class="step-num bubbly">3</span><h3 class="bubbly">we bake it fresh</h3><p>Pick it up or get it delivered. Order 3 days ahead.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="gal-head reveal">
+          <div><p class="kicker">FROM OUR FEED</p><h2 class="bubbly" style="color:var(--cream)">@douce.<span class="blue">cakestudio</span></h2></div>
+          <a href="#" class="btn btn-ghost-blue">Follow on Instagram</a>
+        </div>
+        <div class="gal-grid">
+          <a href="#" class="gal-item reveal"><img src="images/posts/post-09-taste-the-love.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a><a href="#" class="gal-item reveal"><img src="images/posts/post-08-made-from-scratch.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a><a href="#" class="gal-item reveal"><img src="images/posts/post-07-bake-bite-bliss.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a><a href="#" class="gal-item reveal"><img src="images/posts/post-06-swirl-of-happiness.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a><a href="#" class="gal-item reveal"><img src="images/posts/post-05-taste-every-bite.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a><a href="#" class="gal-item reveal"><img src="images/posts/post-04-sweetness.jpg" alt="Doucé Instagram post"><span class="gal-heart" aria-hidden="true">♥</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <p class="kicker light">SAY HELLO</p>
+          <h2 class="bubbly">something sweet<br>is coming your way!</h2>
+          <p>Order a cake, ask a question or just say hi. Contact us on social media, we reply fast!</p>
+          <div class="socials">
+            <a href="#" class="social" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
+            <a href="#" class="social" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.2 20v-6.6h2.2l.4-2.7h-2.6V9.1c0-.8.3-1.3 1.4-1.3h1.3V5.4c-.3 0-1-.1-2-.1-2 0-3.3 1.2-3.3 3.4v2h-2.2v2.7h2.2V20" fill="currentColor"/></svg></a>
+            <a href="#" class="social" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.3a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.2 4.3 5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+            <a href="#" class="social" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.5c.3 2 2 4 4.5 5l1.3-1.2 1.7.8-.4 1.6c-3.6.4-7.4-3.2-7.6-6.6L10 8l.9 1.6z" fill="currentColor"/></svg></a>
+          </div>
+          <ul class="info">
+            <li><b>Open</b>Every day · 9am – 9pm</li>
+            <li><b>Address</b>[Your shop address]</li>
+            <li><b>Phone</b>[Your phone number]</li>
+          </ul>
+        </div>
+        <form class="order-form reveal" id="orderForm" novalidate>
+          <div class="form-body">
+            <h3 class="bubbly">order a cake</h3>
+            <label class="field"><span>Your name</span><input type="text" id="fName" required><em></em></label>
+            <label class="field"><span>Phone or WhatsApp</span><input type="tel" id="fPhone" required><em></em></label>
+            <div class="row">
+              <label class="field"><span>What would you like?</span>
+                <select id="fType" required><option value="">Choose…</option><option>Custom cake</option><option>Whole cake from menu</option><option>Cupcake box</option><option>Slices</option></select><em></em></label>
+              <label class="field"><span>Needed by</span><input type="date" id="fDate" required><em></em></label>
+            </div>
+            <label class="field"><span>Tell us more (flavour, size, message)</span><textarea id="fMsg" rows="3"></textarea></label>
+            <button type="submit" class="btn btn-full">Send my order ♡</button>
+          </div>
+          <div class="form-done" aria-live="polite">
+            <svg class="done-icon" aria-hidden="true" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+<circle cx="300" cy="300" r="300" fill="#7FA8E6"/><circle cx="300" cy="300" r="270" fill="none" stroke="#FFF9F0" stroke-width="6" stroke-dasharray="2 22" stroke-linecap="round" opacity=".7"/>
+<defs><filter id="fddg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="7"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#fddg)" transform="translate(10 13)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#4B2A22">D</text></g><g filter="url(#fddg)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#FFF9F0">D</text></g><path d="M318 150 C322 118 338 98 362 88" fill="none" stroke="#4B2A22" stroke-width="9" stroke-linecap="round"/><path d="M352 92 C372 72 404 76 410 92 C390 104 368 104 352 92Z" fill="#7BB67A" stroke="#4B2A22" stroke-width="5"/><circle cx="310" cy="170" r="34" fill="#E0464B" stroke="#4B2A22" stroke-width="7"/><ellipse cx="298" cy="158" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-30 298 158)"/>
+<g stroke-linecap="round" stroke-width="12">
+ <path d="M150 170 l22 -10" stroke="#F99B45"/><path d="M455 210 l14 20" stroke="#FFF9F0"/>
+ <path d="M140 420 l20 14" stroke="#FFF9F0"/><path d="M460 430 l22 -8" stroke="#F99B45"/>
+ <path d="M200 110 l6 -22" stroke="#A3A9EE"/><path d="M420 480 l-8 20" stroke="#A3A9EE"/></g>
+</svg>
+            <h3 class="bubbly">yay, thank you <span id="doneName"></span>!</h3>
+            <p>We got your order request and will message you soon to confirm.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="scallop-top cream" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <svg class="foot-wm" viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg"><defs><filter id="flg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="3.8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#flg)"><text x="259" y="240" font-family="Archivo Black, Arial Black" font-size="220" letter-spacing="-6" rotate="4 -3 5 -3" fill="#FFF9F0"><tspan dy="-8">o</tspan><tspan dy="12">u</tspan><tspan dy="-10">c</tspan><tspan dy="6">é</tspan></text></g><g transform="translate(-28.4 -40) scale(.6667)"><defs><filter id="fldg" x="-15%" y="-25%" width="130%" height="150%"><feGaussianBlur stdDeviation="7"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 30 -12"/></filter></defs><g filter="url(#fldg)"><text x="300" y="420" text-anchor="middle" font-family="Archivo Black, Arial Black" font-size="330" rotate="-6" fill="#FFF9F0">D</text></g><path d="M318 150 C322 118 338 98 362 88" fill="none" stroke="#4B2A22" stroke-width="9" stroke-linecap="round"/><path d="M352 92 C372 72 404 76 410 92 C390 104 368 104 352 92Z" fill="#7BB67A" stroke="#4B2A22" stroke-width="5"/><circle cx="310" cy="170" r="34" fill="#E0464B" stroke="#4B2A22" stroke-width="7"/><ellipse cx="298" cy="158" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-30 298 158)"/></g></svg>
+      <p class="bubbly foot-tag">softness you can taste.</p>
+      <nav class="foot-links"><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#custom">Custom Cakes</a><a href="#contact">Contact</a></nav>
+      <p class="copy">© <span id="year">2026</span> Doucé Cake Studio · Concept website by Clover Studio</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
